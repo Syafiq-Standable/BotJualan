@@ -20,10 +20,9 @@ if (!fs.existsSync(authDir)) {
 }
 
 async function startSock() {
-    const { state, saveCreds } = await useMultiFileAuthState("./auth"); // Naik satu level ke root
+    const { state, saveCreds } = await useMultiFileAuthState("./auth");
 
     const { version } = await fetchLatestBaileysVersion();
-
     const sock = makeWASocket({
         version,
         auth: state,
