@@ -1,0 +1,18 @@
+sales-bot/
+├── src/
+│   ├── index.js
+│   ├── handlers/
+│   │   ├── messageHandler.js
+│   │   └── commandHandler.js
+│   ├── commands/
+│   │   ├── sales.js
+│   │   └── help.js
+│   ├── database/
+│   │   └── salesDatabase.js
+│   ├── utils/
+│   │   └── formatter.js
+│   └── config.js
+├── data/
+│   └── sales.json
+├── package.json
+└── .env
